@@ -7,4 +7,4 @@
 ![esp32pinmap](https://user-images.githubusercontent.com/100738597/233117263-1f795c9c-d6ca-468c-8bcc-b4ea072b39e5.png)
 
 <strong>저는 red와 green LED 를 사용하였습니다.</strong>
-
+![3주차 점등2개](https://user-images.githubusercontent.com/100738597/233118435-b46669c2-3486-4302-a3c8-958e6be01b8e.jpg)
