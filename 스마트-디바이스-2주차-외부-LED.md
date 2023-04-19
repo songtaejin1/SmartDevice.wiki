@@ -7,10 +7,8 @@
 4. 업로드 하기 위해서는 오른쪽 상단에 '->' 표시 클릭
 
 5. 다음으로는 아두이누에 코드를 작성 
-![image](https://user-images.githubusercontent.com/100738597/233100336-3f8d21ff-7d18-4270-b427-c4aefbfa891b.png)
 
-
-*delay을 써서 깜빡이는 불빛 텀을 주었다.
+[image](https://user-images.githubusercontent.com/100738597/233100336-3f8d21ff-7d18-4270-b427-c4aefbfa891b.png)
 
 6. 실행영상
 https://user-images.githubusercontent.com/100738597/233096712-17f5421b-35e0-4a9a-8f29-abac692016bb.mp4
