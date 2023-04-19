@@ -13,7 +13,7 @@
 6.실행영상
 https://user-images.githubusercontent.com/100738597/233096712-17f5421b-35e0-4a9a-8f29-abac692016bb.mp4
 
-7.오류 사항
+7.오류 사항<br/>
 (1) 라이브러리는 ESP32 Dev Module로 해야 한다. 없을 경우 라이브러리에서 다운 
 
 8.해결과정
