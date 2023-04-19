@@ -10,5 +10,6 @@
 ![3주차 점등2개](https://user-images.githubusercontent.com/100738597/233118435-b46669c2-3486-4302-a3c8-958e6be01b8e.jpg)
 
 <strong>연결 방법!!<br/></strong>
-먼저 red PIN번호 GPIO21 에 연결하였고, green PIN번호 GPIO23 에 연결 하였습니다.<br/>
+먼저 red PIN번호 GPIO21 에 연결하였고, green PIN번호 GPIO23 에 연결했다.<br/>
 LED 긴 부분이 + 부분이기 때문에 PIN번호들은 LED 긴 부분과 연결하였습니다.<br/>
+저항선 연결하는 이유는 전류가 흐르면서 넘쳐 문제가 발생하지 않기 하기 위해 저항선을 연결했다.<br/>
