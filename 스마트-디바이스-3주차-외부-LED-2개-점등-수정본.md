@@ -6,5 +6,5 @@
 다음으로는 핀 번호 맵 이다.<br/>
 ![esp32pinmap](https://user-images.githubusercontent.com/100738597/233117263-1f795c9c-d6ca-468c-8bcc-b4ea072b39e5.png)
 
-<strong>저는 빨간색LED와 초록색LED 를 사용하였습니다.</strong>
+<strong>저는 red와 green LED 를 사용하였습니다.</strong>
 
