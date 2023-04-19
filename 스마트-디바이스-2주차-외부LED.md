@@ -16,6 +16,6 @@
 1) 코드에 표시되는 핀모드에다가 + 부분을 연결한 핀번호 21을 작성하였다<br/>
 2) 두 개의 LED를 실행해야 하기 때문에 digitalwrite high 와 low부분을 1개씩 넣었다</br>
 
-마지막으로는 실행 영상입니다.<br/>
+<strong>마지막으로는 실행 영상입니다.<br/></strong>
 https://user-images.githubusercontent.com/100738597/233128363-e124da8b-8584-4d28-bd9d-a0e35125caeb.mp4
 
