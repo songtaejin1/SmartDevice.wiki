@@ -22,7 +22,7 @@
 1)코드에 적혀있는 pinmode 에다가 + 부분을 연결한 핀번호 21, 23을 작성하였다<br/>
 2)두개의 LED를 실행해야하기 때문에 digitalwrite high 와 low부분을 2개씩 만들었다<br/>
 
-다음으로는 점등 영상<br/>
+다음으로는 실행 영상<br/>
 https://user-images.githubusercontent.com/100738597/233123568-14ca13f7-aba4-43af-bb44-6df375e7f323.mp4
 
 
