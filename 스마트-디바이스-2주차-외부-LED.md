@@ -10,9 +10,12 @@
 
 ![image](https://user-images.githubusercontent.com/100738597/233100336-3f8d21ff-7d18-4270-b427-c4aefbfa891b.png)
 
-6. 실행영상
+6.실행영상
 https://user-images.githubusercontent.com/100738597/233096712-17f5421b-35e0-4a9a-8f29-abac692016bb.mp4
 
-7. 오류 사항
+7.오류 사항
 (1) 라이브러리는 ESP32 Dev Module로 해야 한다. 없을 경우 라이브러리에서 다운 
 
+8.해결과정
+[1]int ledpin = 2;을 통해 내부 led핀을 제어할 수 있다.
+[2]digitalWrite() 에 "HIGH" 와 "LOW"을 쓰는 이유는 전압 세기를 나타낸다. 둘중 하나라도 없으면 실행x
