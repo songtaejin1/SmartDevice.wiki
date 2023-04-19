@@ -18,4 +18,5 @@ https://user-images.githubusercontent.com/100738597/233096712-17f5421b-35e0-4a9a
 
 8.해결과정
 [1]int ledpin = 2;을 통해 내부 led핀을 제어할 수 있다.
+
 [2]digitalWrite() 에 "HIGH" 와 "LOW"을 쓰는 이유는 전압 세기를 나타낸다. 둘중 하나라도 없으면 실행x
