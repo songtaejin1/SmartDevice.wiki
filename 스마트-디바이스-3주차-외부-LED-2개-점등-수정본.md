@@ -10,4 +10,4 @@
 ![3주차 점등2개](https://user-images.githubusercontent.com/100738597/233118435-b46669c2-3486-4302-a3c8-958e6be01b8e.jpg)
 
 먼저 빨간색은 PIN번호 GPIO21 에 연결하였고, 초록색 PIN번호 GPIO23 에 연결 하였습니다.<br/>
-LED 긴 부분이 + 부분이기 때문에 PIN번호들은 LED 긴 부분과 연결하였습니다.  
+LED 긴 부분이 + 부분이기 때문에 PIN번호들은 LED 긴 부분과 연결하였습니다.<br/>
