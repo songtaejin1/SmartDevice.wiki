@@ -51,6 +51,10 @@ inject(주입), debug(중간의 데이터 보기)<br/>
 
 여기에서 팔렛트 관리 들어간다음 설치 가능 창에 dash를 친 다음 다운 받아야 빨래터를 사용할수 있다!!
 
+7)결과값<br/>
+![image](https://user-images.githubusercontent.com/100738597/233693689-2ba637f5-3d0f-4b7b-9918-81f048a0a0b2.png)
+
+
 
 
 
