@@ -31,10 +31,10 @@
 2)제일 많이 쓰이는것<br/>
 inject(주입), debug(중간의 데이터 보기)<br/>
 
-3)inject 와 debug연결</br>
+3)inject 와 debug연결<br/>
 ![image](https://user-images.githubusercontent.com/100738597/233688770-f41ce32e-34bc-47ae-831e-3c36b61357b5.png)
 
-
+4)실행하기위해서는 Deplay 클릭<br/>
 
 
 
