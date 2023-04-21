@@ -12,7 +12,7 @@
 4) 잘 정리된 개발 가이드 제공<br/>
 5) 필요한 노드를 직접 제작<br/>
 
-<strong>(1)Node-RED 설치</strong>
+<strong>(1)Node-RED 설치</strong><br/>
 1.npm install -g --unsafe-perm node-red<br/>
 2.npm install --global --production windows-build-tools<br/>
 3.npm install -g --unsafe-perm node-red-admin<br/>
