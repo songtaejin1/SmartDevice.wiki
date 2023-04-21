@@ -11,3 +11,17 @@
 3) JavaScript 프로그램 가능<br/>
 4) 잘 정리된 개발 가이드 제공<br/>
 5) 필요한 노드를 직접 제작<br/>
+
+<strong>(1)Node-RED 설치</strong>
+1.npm install -g --unsafe-perm node-red<br/>
+2.npm install --global --production windows-build-tools<br/>
+3.npm install -g --unsafe-perm node-red-admin<br/>
+
+<strong>(2)설치 완료 후 Node-RED 를 통해 실행 확인<br/>
+<strong>(3)cmd에서 node-red-admin hash-pw를 입력한다.<br/>
+
+설치가 완료되면 맨 밑에 주소와 함께 Starting flows, Started flows의 문구가 뜬다.<br/>
+![image](https://user-images.githubusercontent.com/100738597/233686478-de4e819c-ee88-4763-ad65-fdfdc522a3a3.png)
+
+
+
