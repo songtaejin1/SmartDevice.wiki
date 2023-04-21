@@ -23,5 +23,10 @@
 설치가 완료되면 맨 밑에 주소와 함께 Starting flows, Started flows의 문구가 뜬다.<br/>
 ![image](https://user-images.githubusercontent.com/100738597/233686478-de4e819c-ee88-4763-ad65-fdfdc522a3a3.png)
 
+![image](https://user-images.githubusercontent.com/100738597/233687258-cacd9b56-1bda-4876-a01e-18df1c1e9eb5.png)
+
+<HR>
+
+
 
 
