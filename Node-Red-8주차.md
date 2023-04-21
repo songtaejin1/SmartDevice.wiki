@@ -25,7 +25,8 @@
 <HR>
 <strong>실습</strong><br/>
 1)홈페이지 접속 화면<br/>
-!(https://user-images.githubusercontent.com/100738597/233688042-52612d66-2d68-40e0-9046-80561c36f1dc.png)
+
+![8주차3](https://user-images.githubusercontent.com/100738597/233688309-f41dc27f-44f1-45dd-aa5c-0658661ca0b5.png)
 
 
 
