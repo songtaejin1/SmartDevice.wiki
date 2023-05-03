@@ -1,2 +1,2 @@
-<b>ThingSpeak란?</b><hr>
-sfsdafsdf
+<strong>ThingSpeak란?</strong>
+
