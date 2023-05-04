@@ -51,7 +51,7 @@
 
 ![image](https://user-images.githubusercontent.com/100738597/236257164-7aa4f661-b51e-4a23-8a41-1f26e37e5ce7.png)
  
-*측정되는 시간을 바꾸고 싶으면 delay의 숫자를 바꾸면 된다. 
+* 측정되는 시간을 바꾸고 싶으면 delay의 숫자를 바꾸면 된다. 
 
 <HR>
 
