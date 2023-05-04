@@ -10,15 +10,15 @@
 
 ![image](https://user-images.githubusercontent.com/100738597/236243785-ba8a5c1c-af28-4b81-9a4d-04f281ee78b3.png)
 
-3. 새 채널 클릭하면 이런 화면이 뜬다<br/>
+3. <b>새 채널</b> 클릭하면 이런 화면이 뜬다<br/>
 
 ![image](https://user-images.githubusercontent.com/100738597/236244273-bd4f0532-c3a6-4e6b-81b3-ed3196b719e3.png)
 
-* 새 채널 이름 칸에 넣고 싶은 이름 넣기<br/>
+* <b>새 채널</b> 이름 칸에 넣고 싶은 이름 넣기<br/>
 * 설명은 간단하게 자기 학번 넣기<br/>
 * 온도 와 습도 두가지를 위해 필드1 에다가 temperature, 필드2 에다가 humidity 를 만든다<br/>
 
-4. 위에 모든 활동을 완료하면 이런 화면이 나온다.
+4. 위에 모든 활동을 <b>완료</b>하면 이런 화면이 나온다.
 
 ![THINGSPEAK3](https://user-images.githubusercontent.com/100738597/236245936-7f2b9008-6c3b-41fc-a388-621b8db9a431.png)
 
