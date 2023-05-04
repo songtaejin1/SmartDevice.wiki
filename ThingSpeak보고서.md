@@ -45,7 +45,13 @@
 
 <HR>
 
-#주의 해야할 점
+<strong>주의 해야할 점</strong>
+* 위에 코드를 보면 sside[] 부분과 pass[] 부분이 있는데 sside[]부분에는 현재 노트북과 연결 되어 있는 와이파이 아이디 pass[] 부분에는 그 와이파이 비밀번호를 적어야 한다.<br/>
+* myChannelNumber 부분과 myWriteAPIKey 부분에는 밑에 그림과 같이 id를 myChannelNumber에다가 key에 적혀있는 것은 myWriteAPIkey 부분에다가 작성하면 된다.<br/>
+
+![image](https://user-images.githubusercontent.com/100738597/236257164-7aa4f661-b51e-4a23-8a41-1f26e37e5ce7.png)
+ 
+ 
 
 
 
