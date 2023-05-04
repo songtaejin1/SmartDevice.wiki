@@ -10,4 +10,7 @@
 
 ![image](https://user-images.githubusercontent.com/100738597/236243785-ba8a5c1c-af28-4b81-9a4d-04f281ee78b3.png)
 
+3. 새 채널 클릭하면 이런 화면이 뜬다<br/>
+
+![image](https://user-images.githubusercontent.com/100738597/236244273-bd4f0532-c3a6-4e6b-81b3-ed3196b719e3.png)
 
