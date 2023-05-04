@@ -3,7 +3,7 @@
 * MATLAB을 사용한 분석도 제공하기 때문에 단순히 센서값 축적뿐만 아니라 정밀한 데이터 분석도 가능
 * 분산 컴퓨팅 시스템
 <HR>
-<strong>ThingSpeak설정 방법</strong><br/>
+<strong>ThingSpeak설정 방법</strong><br/><br/>
 
 1. ThingSPeak 사이트 접속<br/>
 2. 사이트 접속 한다음  내 채널 들어가서 새 채널 클릭!<br/>
