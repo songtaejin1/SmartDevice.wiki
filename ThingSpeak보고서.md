@@ -33,5 +33,20 @@
 2. 다음으로는 코드 작성해야 한다.<br/>
 <u>기본적 코드를 알고 싶다면 <b>(1)sketch</b> - <b>(2)Include Library</b> - <b>(3)ThingSpeak</b></u><br/>
 
+![image](https://user-images.githubusercontent.com/100738597/236252750-81d257ce-bce9-477a-98bd-34fc2b7f163b.png)
+![image](https://user-images.githubusercontent.com/100738597/236252899-b02013dc-53ec-488d-882b-912e332a1e76.png)
+![image](https://user-images.githubusercontent.com/100738597/236253014-91905ecf-ea2a-4efe-b9c0-64a1ef1f6eae.png)
+
+3. 위의 코드를 작성하고 upload하면 된다.<br/>
+
+4. 문제가 없을시 이런 화면이 뜨면 성공이다.<br/>
+
+![THINGSPEAK6](https://user-images.githubusercontent.com/100738597/236253339-13e87888-69e4-4828-988f-a5f90f0bd733.png)
+
+
+
+
+
+
 
 
