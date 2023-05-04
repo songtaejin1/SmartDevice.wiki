@@ -26,5 +26,12 @@
 
 <strong>아두이노 실행하기</strong><br/>
 
+1. 아두이노에 들어가면 제일 먼저 해야할 것은 라이브러리 에서 <b>ThingSpeak by MathWorks</b> 를 다운 해야한다.<br/>
+
+![THINGSPEAK4](https://user-images.githubusercontent.com/100738597/236250622-a3fa1489-e5db-4318-bcf2-4f1997dcb756.png)
+
+2. 다음으로는 코드 작성해야 한다.<br/>
+[기본적 코드를 알고 싶으면 (1)sketch - (2)Include Library - (3)ThingSpeak 하면 된다]<br/>
+
 
 
