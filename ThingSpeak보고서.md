@@ -8,3 +8,6 @@
 1. ThingSPeak 사이트 접속<br/>
 2. 사이트 접속 한다음  내 채널 들어가서 새 채널 클릭!<br/>
 
+![image](https://user-images.githubusercontent.com/100738597/236243785-ba8a5c1c-af28-4b81-9a4d-04f281ee78b3.png)
+
+
