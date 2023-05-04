@@ -5,4 +5,5 @@
 <HR>
 <strong>ThingSpeak설정 방법</strong>
 1. ThingSpeak 홈페이지 들어가기<br>
-![THINGSPEAK1](https://user-images.githubusercontent.com/100738597/236234256-484da1e3-02d9-4bb0-b958-ab9dc1cfabc4.png)
+![THINGSPEAK1](https://user-images.githubusercontent.com/100738597/236234458-14be6ce1-eb3b-468f-ae1e-6453d764da9c.png)
+
