@@ -6,5 +6,5 @@
 <strong>ThingSpeak설정 방법</strong><br/>
 
 1. ThingSPeak 사이트 접속<br/>
-2. 접속 후 채널 클릭<br/>
+2. 사이트 접속 한다음  내 채널 들어가서 새 채널 클릭!<br/>
 
