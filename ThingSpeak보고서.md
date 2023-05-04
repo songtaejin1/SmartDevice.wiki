@@ -5,12 +5,12 @@
 <HR>
 <strong>ThingSpeak설정 방법</strong><br/><br/>
 
-1. <b>ThingSPeak</b> 사이트 접속<br/>
-2. 사이트 접속 한다음  내 채널 들어가서 새 채널 클릭!<br/>
+<b>1.</b> <b>ThingSPeak</b> 사이트 접속<br/>
+<b>2.</b> 사이트 접속 한다음  내 채널 들어가서 새 채널 클릭!<br/>
 
 ![image](https://user-images.githubusercontent.com/100738597/236243785-ba8a5c1c-af28-4b81-9a4d-04f281ee78b3.png)
 
-3. <b>새 채널</b> 클릭하면 이런 화면이 뜬다<br/>
+<b>3.</b> <b>새 채널</b> 클릭하면 이런 화면이 뜬다<br/>
 
 ![image](https://user-images.githubusercontent.com/100738597/236244273-bd4f0532-c3a6-4e6b-81b3-ed3196b719e3.png)
 
@@ -18,7 +18,7 @@
 * 설명은 간단하게 자기 학번 넣기<br/>
 * 온도 와 습도 두가지를 위해 필드1 에다가 temperature, 필드2 에다가 humidity 를 만든다<br/>
 
-4. 위에 모든 활동을 <b>완료</b>하면 이런 화면이 나온다.
+<b>4.</b> 위에 모든 활동을 <b>완료</b>하면 이런 화면이 나온다.
 
 ![THINGSPEAK3](https://user-images.githubusercontent.com/100738597/236245936-7f2b9008-6c3b-41fc-a388-621b8db9a431.png)
 
@@ -26,20 +26,20 @@
 
 <strong>아두이노 실행하기</strong><br/>
 
-1. 아두이노에 들어가면 제일 먼저 해야할 것은 라이브러리 에서 <b>ThingSpeak by MathWorks</b> 를 다운 해야한다.<br/>
+<b>1.</b> 아두이노에 들어가면 제일 먼저 해야할 것은 라이브러리 에서 <b>ThingSpeak by MathWorks</b> 를 다운 해야한다.<br/>
 
 ![THINGSPEAK4](https://user-images.githubusercontent.com/100738597/236250622-a3fa1489-e5db-4318-bcf2-4f1997dcb756.png)
 
-2. 다음으로는 코드 작성해야 한다.<br/>
+<b>2.</b> 다음으로는 코드 작성해야 한다.<br/>
 <u>기본적 코드를 알고 싶다면 <b>(1)sketch</b> - <b>(2)Include Library</b> - <b>(3)ThingSpeak</b></u><br/>
 
 ![image](https://user-images.githubusercontent.com/100738597/236252750-81d257ce-bce9-477a-98bd-34fc2b7f163b.png)
 ![image](https://user-images.githubusercontent.com/100738597/236252899-b02013dc-53ec-488d-882b-912e332a1e76.png)
 ![image](https://user-images.githubusercontent.com/100738597/236253014-91905ecf-ea2a-4efe-b9c0-64a1ef1f6eae.png)
 
-3. 위의 코드를 작성하고 upload하면 된다.<br/>
+<b>3.</b> 위의 코드를 작성하고 upload하면 된다.<br/>
 
-4. 문제가 없을시 이런 화면이 뜨면 성공이다.<br/>
+<b>4.</b> 문제가 없을시 이런 화면이 뜨면 성공이다.<br/>
 
 ![THINGSPEAK6](https://user-images.githubusercontent.com/100738597/236253339-13e87888-69e4-4828-988f-a5f90f0bd733.png)
 
