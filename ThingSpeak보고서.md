@@ -31,7 +31,7 @@
 ![THINGSPEAK4](https://user-images.githubusercontent.com/100738597/236250622-a3fa1489-e5db-4318-bcf2-4f1997dcb756.png)
 
 2. 다음으로는 코드 작성해야 한다.<br/>
-[기본적 코드를 알고 싶으면 (1)sketch - (2)Include Library - (3)ThingSpeak 하면 된다]<br/>
+{기본적 코드를 알고 싶으면 <b>(1)sketch</b> - <b>(2)Include Library</b> - <b>(3)ThingSpeak</b> 하면 된다]<br/>
 
 
 
