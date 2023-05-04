@@ -4,3 +4,7 @@
 * 분산 컴퓨팅 시스템
 <HR>
 <strong>ThingSpeak설정 방법</strong>
+1. ThingSPeak 사이트 접속
+2. 접속 후 채널 클릭
+![image](https://user-images.githubusercontent.com/100738597/236241232-65b8f85c-5d4f-4245-91c8-d72f98a695d2.png)
+
