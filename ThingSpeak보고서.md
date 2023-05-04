@@ -14,3 +14,8 @@
 
 ![image](https://user-images.githubusercontent.com/100738597/236244273-bd4f0532-c3a6-4e6b-81b3-ed3196b719e3.png)
 
+* 새 채널 이름 칸에 넣고 싶은 이름 넣기<br/>
+* 설명은 간단하게 자기 학번 넣기<br/>
+* 온도 와 습도 두가지를 위해 필드1, 필드2 를 만든다<br/>
+
+
