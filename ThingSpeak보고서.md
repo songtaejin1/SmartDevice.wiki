@@ -3,3 +3,6 @@
 * MATLAB을 사용한 분석도 제공하기 때문에 단순히 센서값 축적뿐만 아니라 정밀한 데이터 분석도 가능
 * 분산 컴퓨팅 시스템
 <HR>
+<strong>ThingSpeak설정 방법</strong>
+1. ThingSpeak 홈페이지 들어가기
+![THINGSPEAK1](https://user-images.githubusercontent.com/100738597/236234256-484da1e3-02d9-4bb0-b958-ab9dc1cfabc4.png)
