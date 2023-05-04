@@ -4,6 +4,4 @@
 * 분산 컴퓨팅 시스템
 <HR>
 <strong>ThingSpeak설정 방법</strong>
-1. ThingSpeak 홈페이지 들어가기<br>
-THINGSPEAK1.png
-
+![THINGSPEAK1](https://user-images.githubusercontent.com/100738597/236234789-e8f076f4-8091-46a2-9b69-9313033bceb5.png)
