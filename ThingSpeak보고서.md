@@ -4,4 +4,3 @@
 * 분산 컴퓨팅 시스템
 <HR>
 <strong>ThingSpeak설정 방법</strong>
-![image](https://user-images.githubusercontent.com/100738597/236235391-7a9ed70f-326e-459d-87bf-dbb9d17be98a.png)<br>
