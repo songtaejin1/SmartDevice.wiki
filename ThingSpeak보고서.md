@@ -51,7 +51,16 @@
 
 ![image](https://user-images.githubusercontent.com/100738597/236257164-7aa4f661-b51e-4a23-8a41-1f26e37e5ce7.png)
  
- 
+*측정되는 시간을 바꾸고 싶으면 delay의 숫자를 바꾸면 된다. 
+
+<HR>
+
+<strong>오류 사항</strong>
+
+![THINGSPEAK5](https://user-images.githubusercontent.com/100738597/236257748-57996985-9fe3-49aa-a047-710432e331a8.png)
+
+모든걸 완료하고 업로드를 했는데 위에 같이 문장이 떠서 여러가지 시도 끝에 와이파이를 바꾸니 잘 되었다<br/>
+
 
 
 
