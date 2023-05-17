@@ -4,3 +4,12 @@
 <HR>
 
 <strong>코드</strong>
+
+![온,습도 코드1](https://github.com/songtaejin1/SmartDevice/assets/100738597/fa4fb84b-9048-4f89-a8e0-b68212132013)
+
+![온,습도 코드2](https://github.com/songtaejin1/SmartDevice/assets/100738597/1e224852-619a-4012-8633-f90914cad1cc)
+
+![온,습도 코드3](https://github.com/songtaejin1/SmartDevice/assets/100738597/328c08c3-c26e-47ad-a6a5-2955321553b4)
+
+
+
