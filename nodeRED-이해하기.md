@@ -17,4 +17,15 @@
 플로우 구성 이유는 Node-RED에서 그 값을 일고 디버그창에 나타내기 위해 순서를 HTTP IN - FUNCTION - HTTP Re - Debug 로 구성하였다 </br>
 
 <strong>노드 설정</strong>
+1. HTTP IN 노드 설정</br>
+
+![속성메소드1](https://github.com/songtaejin1/SmartDevice/assets/100738597/da969536-c57e-45a6-8aed-60854549e06f)</br>
+<hr>
+
+2. function 노드 설정
+
+msg.payload = msg.payload.temperature;
+
+return msg;
+
 
