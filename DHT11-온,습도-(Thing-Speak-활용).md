@@ -12,5 +12,6 @@
 ![온,습도 코드3](https://github.com/songtaejin1/SmartDevice/assets/100738597/328c08c3-c26e-47ad-a6a5-2955321553b4)
 
 <strong>코드 설명</strong>
-
+* SSID에는 와이파이 이름, PASSWORD에는 와이파이 비밀번호
+* 온, 습도를 하기 위해서 DHT11을 연결했다! 
 
