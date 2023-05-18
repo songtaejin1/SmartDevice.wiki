@@ -16,7 +16,6 @@
 * 온, 습도를 하기 위해서 DHT11을 연결했다!</br>
 
 ![온습도dht11사진](https://github.com/songtaejin1/SmartDevice/assets/100738597/7e68f286-1333-47b1-bf56-acfc5bac9e0e)</br>
-
 위에 사진이 DHT11 연결 사진 입니다</br>
 
 * SERVER는 thingspeak 주소, KEY에는 나의 thingspeak key 번호 입력 을 했다</br>
