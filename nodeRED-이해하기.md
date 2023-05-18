@@ -25,8 +25,15 @@
 2. function 노드 설정</br>
 
 <strong>코드</strong></br>
-msg.payload = msg.payload.temperature;</U></br>
 
-return msg;</br>
+msg.payload = msg.payload.temperature;</U></br>
+<hr>
+
+3. HTTP 노드 설정</br>
+
+![http1](https://github.com/songtaejin1/SmartDevice/assets/100738597/c829a792-ae0a-4c8c-bc5a-a7c6fabbac43)</br>
+
+HTTP Response 노드는 HTTP에서 request가 성공했음을 알려주는 상태코드로 간략하게 200 작성</br>
+
 
 
