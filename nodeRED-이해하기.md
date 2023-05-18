@@ -24,9 +24,8 @@
 
 2. function 노드 설정</br>
 
-코드!!</br>
-
-<U>msg.payload = msg.payload.temperature;</U></br>
+<strong>코드</strong></br>
+msg.payload = msg.payload.temperature;</U></br>
 
 return msg;</br>
 
