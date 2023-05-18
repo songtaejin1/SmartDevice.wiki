@@ -6,4 +6,15 @@
 
 <strong> nodeRED 이해하기</strong>
 
-![노드레드1](https://github.com/songtaejin1/SmartDevice/assets/100738597/22f091d5-41ca-4985-9656-2f075ef64d92)
+<U> nodeRED란 Node.js위에서 작동되는 것으로 Node.js에서 웹에 get을 요청하는 방법</U></br>
+
+
+
+<strong>플로우 구성 및 노드 설정</strong>
+
+![노드레드1](https://github.com/songtaejin1/SmartDevice/assets/100738597/22f091d5-41ca-4985-9656-2f075ef64d92)</br>
+
+플로우 구성 이유는 Node-RED에서 그 값을 일고 디버그창에 나타내기 위해 순서를 HTTP IN - FUNCTION - HTTP Re - Debug 로 구성하였다 </br>
+
+<strong>노드 설정</strong>
+
