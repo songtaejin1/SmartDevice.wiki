@@ -12,6 +12,13 @@
 ![온,습도 코드3](https://github.com/songtaejin1/SmartDevice/assets/100738597/328c08c3-c26e-47ad-a6a5-2955321553b4)
 
 <strong>코드 설명</strong>
-* SSID에는 와이파이 이름, PASSWORD에는 와이파이 비밀번호
-* 온, 습도를 하기 위해서 DHT11을 연결했다! 
+* SSID에는 와이파이 이름, PASSWORD에는 와이파이 비밀번호</br>
+* 온, 습도를 하기 위해서 DHT11을 연결했다!</br>
+
+![온습도dht11사진](https://github.com/songtaejin1/SmartDevice/assets/100738597/7e68f286-1333-47b1-bf56-acfc5bac9e0e)</br>
+
+위에 사진이 DHT11 연결 사진 입니다</br>
+
+* SERVER는 thingspeak 주소, KEY에는 나의 thingspeak key 번호 입력 을 했다</br>
+
 
