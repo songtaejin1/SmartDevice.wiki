@@ -22,9 +22,11 @@
 ![속성메소드1](https://github.com/songtaejin1/SmartDevice/assets/100738597/da969536-c57e-45a6-8aed-60854549e06f)</br>
 <hr>
 
-2. function 노드 설정
+2. function 노드 설정</br>
 
-msg.payload = msg.payload.temperature;
+코드!!</br>
+
+<U>msg.payload = msg.payload.temperature;</U>
 
 return msg;
 
