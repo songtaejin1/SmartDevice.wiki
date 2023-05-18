@@ -26,8 +26,8 @@
 
 코드!!</br>
 
-<U>msg.payload = msg.payload.temperature;</U>
+<U>msg.payload = msg.payload.temperature;</U></br>
 
-return msg;
+return msg;</br>
 
 
