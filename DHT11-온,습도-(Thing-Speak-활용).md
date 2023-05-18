@@ -19,5 +19,10 @@
 위에 사진이 DHT11 연결 사진 입니다</br>
 
 * SERVER는 thingspeak 주소, KEY에는 나의 thingspeak key 번호 입력 을 했다</br>
+<hr>
+
+<strong>결과</strong>
+
+![온,습도](https://github.com/songtaejin1/SmartDevice/assets/100738597/e0ca8a40-c419-42d1-bfa1-8967df0a3b3f)
 
 
