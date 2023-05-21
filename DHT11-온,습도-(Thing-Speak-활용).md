@@ -27,7 +27,7 @@
 <hr>
 
 <strong>오류사항 및 해결</strong>
-1. 와이파이 문제로 인해 connect   ing network 이런식으론 떠서 와아피이을 후정해 보니 되었다            
-2. dht11 데이터 연결은  #define DHT13번에 꼭 연결해냐 한다
+1. 와이파이 문제로 인해 connecting network 이런식으론 떠서 와아피이를 수정해 봤는데 되었다            
+2. dht11 데이터 연결은  #define DHT13번에 꼭 연결해야 한다
 
 
