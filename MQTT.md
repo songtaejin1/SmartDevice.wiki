@@ -26,7 +26,7 @@
 
 ![mqttclient두번째 페이지](https://github.com/songtaejin1/SmartDevice/assets/100738597/206755ff-b653-4cec-bf65-c234b77cc41a)
 
-두번째 페이지로 넘어가면 위와 같은 사진이 뜹니다. 이 때 구독 창에다가 <strong>새 주제 구독 추가</strong>눌러서 temmp, humid를 만듭니다. 만들면 메시지 라인에 숫자가 뜹니다.<br>
+두번째 페이지로 넘어가면 위와 같은 사진이 뜹니다. 이 때 구독 창에다가 <strong>새 주제 구독 추가</strong>눌러서 temp, humid를 만듭니다. 만들면 메시지 라인에 숫자가 뜹니다.<br>
 <HR>
 
 <strong>다음으로는 코드 입니다</strong>
