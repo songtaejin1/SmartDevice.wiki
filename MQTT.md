@@ -22,5 +22,92 @@
 
 ![mqttclient화면](https://github.com/songtaejin1/SmartDevice/assets/100738597/5d86543b-d4b8-4f7f-b438-271edf627b26)
 
-여기서 클라이언트id만 원하는 걸로 바꿉니다.
+여기서 클라이언트id만 원하는 걸로 바꿉니다.<br>
+
+![mqttclient두번째 페이지](https://github.com/songtaejin1/SmartDevice/assets/100738597/206755ff-b653-4cec-bf65-c234b77cc41a)
+
+두번째 페이지로 넘어가면 위와 같은 사진이 뜹니다. 이 때 구독 창에다가 <strong>새 주제 구독 추가</strong>눌러서 temmp, humid를 만듭니다. 만들면 메시지 라인에 숫자가 뜹니다.<br>
+<HR>
+
+<strong>다음으로는 코드 입니다</strong>
+
+#include <EspMQTTClient.h>
+
+#include <DHT.h>
+
+#define DHTTYPE DHT11
+
+DHT dht(13, DHTTYPE);
+
+float temp1,humid1;
+
+char temp[10];
+
+char humid[10];
+
+EspMQTTClient client(
+
+"Ip-time1", // SSID
+
+"songtaejin123456789", // PW
+
+"broker.mqtt-dashboard.com", // MQTT Broker 서버 IP
+
+"MQTT_TestClient", // 클라이언트 이름
+
+1883// MQTT 포트번호
+
+);
+
+void setup()
+
+{
+
+Serial.begin(115200);
+
+dht.begin();
+
+client.enableDebuggingMessages();
+
+client.enableLastWillMessage("TestClient/lastwill", "I am going offline");
+
+}
+
+void onConnectionEstablished(){
+
+}
+
+void loop() {
+
+client.loop();
+
+temp1 = dht.readTemperature();
+
+humid1 = dht.readHumidity();
+
+sprintf(temp, "%.2f" ,dht.readTemperature());
+
+sprintf(humid, "%.2f" ,dht.readHumidity());
+
+Serial.print(F("Humidity : "));
+
+Serial.println(humid1);
+
+Serial.print(F("Temperature : "));
+
+Serial.println(temp1);
+
+client.publish("temp", temp);
+
+client.publish("humid", humid);
+
+delay(5000);
+
+}
+
+
+
+
+
+
 
