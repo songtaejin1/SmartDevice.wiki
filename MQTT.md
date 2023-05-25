@@ -105,6 +105,21 @@ delay(5000);
 
 }
 
+<strong>결과</strong>
+
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/e3aebf81-3169-44af-aa7a-cc0cae5f55fc)
+
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/75595e98-02ac-46bd-88a0-ee3e399efab5)
+<HR>
+
+<strong>문제점 및 수정사항</strong>
+1. 와이파이 연결로 인해 실행이 되지 않았다. [휴대폰 핫스팟을 통해 해결]
+2. DHT11 을 잘못 연결해서 실행이 되지 않았다. [DHT11 재 연결후 해결 완료]
+
+
+
+
+
 
 
 
