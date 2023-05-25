@@ -108,7 +108,6 @@ delay(5000);
 <strong>결과</strong>
 
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/e3aebf81-3169-44af-aa7a-cc0cae5f55fc)
-
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/75595e98-02ac-46bd-88a0-ee3e399efab5)
 <HR>
 
