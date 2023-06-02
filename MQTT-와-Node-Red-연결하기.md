@@ -25,7 +25,7 @@
 ![mqtt결과2](https://github.com/songtaejin1/SmartDevice/assets/100738597/e7187d31-aefc-4c1e-8c26-9bdf6a0496ad)
 
 오류사항 <BR>
-1. 
+1. <BR>
 ![nodered 수정사항](https://github.com/songtaejin1/SmartDevice/assets/100738597/0c34d958-ee43-4a13-9b36-f50a60001847)
 
 
