@@ -11,10 +11,14 @@
 <strong><U>그 다음으로는 MQTT Node 세팅 해준다</U></strong> <BR>
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/c0e86216-7c34-4048-a9d6-a727631fff7a)
 
-그 다음으로는 코드 입니다 <BR>
+<strong><U>그 다음으로는 코드 입니다</U></strong> <BR>
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/c9755e3f-fb16-4c55-a5e3-55966159a0fb)
 
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/dfd3dc75-049e-42bf-ac91-6bb9f44a3446)
 
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/e2dba92b-c435-451b-b522-ae4e8f84de5a)
+<HR>
+
+<strong><U>마지막으로 결과값 과 오류사항 해결</U></strong>
+
 
