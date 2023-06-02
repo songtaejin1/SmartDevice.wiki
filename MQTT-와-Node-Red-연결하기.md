@@ -24,13 +24,13 @@
 
 ![mqtt결과2](https://github.com/songtaejin1/SmartDevice/assets/100738597/e7187d31-aefc-4c1e-8c26-9bdf6a0496ad)
 
-오류사항 <BR>
-1.<BR>
+<strong>오류사항</strong> <BR>
+<U>1. 위 사진</U><BR>
 ![nodered 수정사항](https://github.com/songtaejin1/SmartDevice/assets/100738597/0c34d958-ee43-4a13-9b36-f50a60001847)
  
 *해결 방법: 전파선 연결을 잘못해서 위와 같은 에러가 떠서 전파선 재 연결후 해결 완료. <BR>
 
-2. 코드에 한국어를 작성해서 오류가 떴다 <BR>
+<U>2. 코드에 한국어를 작성해서 오류가 떴다</U> <BR>
 
 *해결 방법: 영어를 한국어 번역 후 재 수정 하였다. 
 
