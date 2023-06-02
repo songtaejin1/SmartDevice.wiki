@@ -11,3 +11,5 @@
 
 그 다음으로는 MQTT Node 세팅 해준다 <BR>
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/c0e86216-7c34-4048-a9d6-a727631fff7a)
+
+그 다음으로는 Node 구성 입니다 <BR>
