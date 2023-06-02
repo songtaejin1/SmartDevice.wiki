@@ -8,3 +8,6 @@
 
 <strong><U>Node-Red 설정</U></strong>
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/7c174719-7d9a-431f-8a30-718eb4d5ac4e)
+
+그 다음으로는 MQTT Node 세팅 해준다 <BR>
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/c0e86216-7c34-4048-a9d6-a727631fff7a)
