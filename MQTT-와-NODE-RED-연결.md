@@ -5,3 +5,6 @@
 4. 코드 <BR>
 5. 결과값 <BR>
 <HR>
+
+<strong><U>Node-Red 설정</U></strong>
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/7c174719-7d9a-431f-8a30-718eb4d5ac4e)
