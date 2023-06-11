@@ -14,17 +14,21 @@
 
 <strong>클라우드 설명</strong> <BR>
 (1) 데이터를 보관, 정리, 분석하고 새로운 서비스를 빠르게 추진할 수 있도록 <U>각종 인프라와 IT 기술을 빌려주는 서비스</U><BR>
+
 (2) 언제 어디서나 인터넷을 통해서 접속이 가능한 환경 <BR>
+
 (3) 3가지 형태의 클라우드 <BR>
-[1] 퍼블릭 클라우드 <BR>
-[2] 하이브리드 클라우드 <BR>
-[3] 프라이빗 클라우드 <BR>
+- 퍼블릭 클라우드 <BR>
+- 하이브리드 클라우드 <BR>
+- 프라이빗 클라우드 <BR>
+
 (4) 핵심 서비스 <BR>
-[1] IaaS <BR>
-[2] PaaS <BR>
-[3] SaaS <BR>
-[4] EaaS <BR>
-![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/1c78f0c5-cecf-426a-ba25-ee087e857812)
+- IaaS <BR>
+- PaaS <BR>
+- SaaS <BR>
+- EaaS <BR>
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/f38912ee-47d7-43c8-a79a-46d8aac47922)
+
 
 
 
