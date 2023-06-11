@@ -31,6 +31,11 @@
 ![img](https://github.com/songtaejin1/SmartDevice/assets/100738597/51464c34-74de-435d-bd12-ac196b9035ec)
 <HR>
 <strong>AWS 디바이스 생성 방법</strong><br>
+(1)
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/54500b4e-0bb5-4a86-bbf3-ea5f63035c49)
+무료 계정 아이디 생성 <BR>
+
+(2) 
 
 
 
