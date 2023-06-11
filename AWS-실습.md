@@ -33,11 +33,10 @@
 <strong>AWS 디바이스 생성 방법</strong><br>
 (1)
 
-![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/2a8193dd-c394-4bd3-8889-afb37040b369)
-
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/2a8193dd-c394-4bd3-8889-afb37040b369)<BR>
 무료 계정 아이디 생성 <BR>
-(2) AWS IoT console -> Register a new thing -> Crete a single thing 선택
-(3)
+(2) AWS IoT console -> Register a new thing -> Crete a single thing 선택 <BR>
+(3) 
 
 
 
