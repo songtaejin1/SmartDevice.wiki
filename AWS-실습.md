@@ -48,6 +48,16 @@
 <strong>코드</strong> <BR>
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/b09c5a46-d915-4170-b67a-471f335a65a4)
 
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/59e82db9-6af5-4eec-8737-88d6b1efc5a0)
+
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/cb732f4e-038d-43fb-a569-8cbc7cafc0f0)
+
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/4c4fffae-80a5-4020-8f36-bd2fa6378829)
+
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/bac2a24c-8067-437e-8872-496fa1ba5794)
+
+
+
 
 
 
