@@ -36,7 +36,19 @@
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/2a8193dd-c394-4bd3-8889-afb37040b369)<BR>
 무료 계정 아이디 생성 <BR>
 (2) AWS IoT console -> Register a new thing -> Crete a single thing 선택 <BR>
-(3) 
+(3) 새 항목 MyNewESP32 지정 후 필드는 기본값 설정 <BR>
+(4) Create certificate 클릭 후 thin cert 와 private key 그리고 Amazon Root CA1 을 다운로드 한다. <BR>
+(5) Activate, Attach a policy 선택 <BR>
+(6) Policy 추가 건너뛴 후 Register Thing 선택 <BR>
+(7) AWS Iot console 메뉴에서 Secure, Policies, Creat a policy 선택 <BR>
+(8) Policy 이름을 ESP32Policy 로 바꾼 후 Advanced 선택
+(9) Policy 템플릿을 붙여 넣기 
+<HR>
+
+<strong>코드</strong> <BR>
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/b09c5a46-d915-4170-b67a-471f335a65a4)
+
+
 
 
 
