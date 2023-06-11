@@ -4,7 +4,7 @@
 1. AWS 및 클라우드 설명 <BR>
 2. AWS 디바이스 생성 방법 <BR>
 3. 코드 <BR>
-4. AWS 주의사항? <BR>
+4. AWS 실습을 통해 배운점 <BR>
 <HR>
 <strong>AWS 설명</strong> <BR>
 (1) Amazon Web Service 약자 <BR>
@@ -55,6 +55,12 @@
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/4c4fffae-80a5-4020-8f36-bd2fa6378829)
 
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/bac2a24c-8067-437e-8872-496fa1ba5794)
+<HR>
+
+<strong>실습을 통해 배운점 및 오류사항 해결</strong>
+- AWS 에 대해 자세히 알아볼수 있었다
+- 클라우드 에 대해 알수 있게 되었다
+- AWS 와 클라우드 용어에 대해 알게 되었다.
 
 
 
