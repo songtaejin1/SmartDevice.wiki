@@ -27,7 +27,8 @@
 - PaaS <BR>
 - SaaS <BR>
 - EaaS <BR>
-![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/f38912ee-47d7-43c8-a79a-46d8aac47922)
+
+![img](https://github.com/songtaejin1/SmartDevice/assets/100738597/51464c34-74de-435d-bd12-ac196b9035ec)
 
 
 
