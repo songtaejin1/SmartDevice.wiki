@@ -57,10 +57,13 @@
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/bac2a24c-8067-437e-8872-496fa1ba5794)
 <HR>
 
-<strong>실습을 통해 배운점 및 오류사항 해결</strong>
-- AWS 에 대해 자세히 알아볼수 있었다
-- 클라우드 에 대해 알수 있게 되었다
-- AWS 와 클라우드 용어에 대해 알게 되었다.
+<strong>실습을 통해 배운점</strong> <BR>
+- AWS 에 대해 자세히 알아볼수 있었다 <BR>
+- 클라우드 에 대해 알수 있게 되었다 <BR>
+- AWS 와 클라우드 용어에 대해 알게 되었다. <BR>
+
+<strong>오류사항 과 해결 방법</strong> <BR>
+- 가정용 핫스팟을 사용하였지만 연결이 잘 안돼 -> 휴대폰 핫스팟을 통해 문제 해결 <BR>
 
 
 
