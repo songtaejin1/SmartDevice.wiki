@@ -36,8 +36,8 @@
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/2a8193dd-c394-4bd3-8889-afb37040b369)
 
 무료 계정 아이디 생성 <BR>
-
-(2) 
+(2) AWS IoT console -> Register a new thing -> Crete a single thing 선택
+(3)
 
 
 
