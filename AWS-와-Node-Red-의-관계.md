@@ -20,6 +20,32 @@ AWS는 MQTT 프로토콜을 지원하며, Node-Red 에서는 AWS 와 Node-RED를
 
 <HR>
 
+<strong> string 전처리 해야하는 이유 </strong> <BR>
+(1) 데이터 유효성 검사: 수신한 문자열 데이터가 올바른 형식인지 검사 <BR>
+(2) 보안 및 취약점 방지: 악의적인 공격이나 취약점을 이용한 공격을 방지 <BR>
+(3) 인코딩 및 디코딩: 통신에는 인코딩을 통해 데이터를 전송 할 수 있고 디코딩을 하여 복원 <BR>
+(4) 문자열 형식 맞추기: 서로 다른 시스템간 데이터 교환에서는 문자열을 맞추는 것이 중요 <BR>
+(5) 성능 개선: 문자열 데이터의 크기를 줄이거나 특정 문자열의 작업을 효율적으로 수 <BR>
+
+<HR>
+
+<strong> 코드 </strong>
+
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/ea5559a1-ade4-4a6a-8075-ec86b79a4929) 
+
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/df38396f-e98c-4163-8c22-8fa3276c4de9)
+
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/c4b4c2d7-bc12-41d2-891d-66a37a47e5be)
+
+![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/ef3b095f-3704-477c-bb67-7315f526f7a2)
+
+
+
+
+
+
+
+
 
 
  
