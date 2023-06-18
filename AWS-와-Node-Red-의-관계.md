@@ -39,6 +39,16 @@ AWS는 MQTT 프로토콜을 지원하며, Node-Red 에서는 AWS 와 Node-RED를
 
 ![image](https://github.com/songtaejin1/SmartDevice/assets/100738597/ef3b095f-3704-477c-bb67-7315f526f7a2)
 
+<strong>코드 설명</strong> <BR>
+
+ESP32는 WI-FI 를 통해 AWS IoT에 연결하고 프로토콜을 사용하여 데이터를 발행합니다. 그 다음 구독자는 해당 토픽을 구독하여 데이터를 수신하고 필요한 작업을 수행 합니다. 따라서 위 코드를 통해 ESP32 와 AWS IoT 연결을 통해 해당 데이터를 수힌하고 작업을 수행합니다.
+ 
+<HR>
+
+<strong>실습 후기</strong> <BR>
+AWS 와 Node-Red의 관계를 자세히 공부할수 있어서 좋았고 Node-Red를 통해 다양한 활동들을 할수 있어서 좋은 것 같습니다. 처음에 들어갔을때 AWS에 대해 잘 알지 못해 많이 헤맸는 여러번의 실습 끝에 잘 활용할수 있게 되었습니다.
+
+
 
 
 
